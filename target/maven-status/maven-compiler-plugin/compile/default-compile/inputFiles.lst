@@ -1,0 +1,13 @@
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\controller\LiteratureController.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\domain\AnalysisResult.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\domain\Literature.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\LiteratureReviewApplication.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\repository\AnalysisResultRepository.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\repository\LiteratureRepository.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\service\AnalysisService.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\service\ImportService.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\service\ManagementService.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\service\OutlineService.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\service\ReportService.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\service\SearchService.java
+C:\Users\NIERGAM\Desktop\harness-template-main1\literature-review-harness\src\main\java\com\example\literature\service\WritingService.java
